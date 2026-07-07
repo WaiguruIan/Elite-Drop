@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Elite Drop</string>
+    <string name="select_file">Select File</string>
+    <string name="change_file">Change File</string>
+    <string name="stop_server">Stop Server</string>
+    <string name="scan_to_download">Scan to Download</string>
+    <string name="qr_placeholder">QR code will appear here</string>
+    <string name="status_idle">Select a file to share it over your local network.</string>
+    <string name="status_starting">Starting server…</string>
+    <string name="status_running">Scan the QR code or open the URL on any device in your network.</string>
+    <string name="status_error">Failed to start server. Make sure you are connected to a WiFi network.</string>
+    <string name="tagline">Local file sharing — fast &amp; simple</string>
+</resources>
